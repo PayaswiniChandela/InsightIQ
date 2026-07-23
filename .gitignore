@@ -1,22 +1,26 @@
 # Virtual Environment
 .venv/
+venv/
 
 # Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
 # IDE
 .idea/
-
-# Environment Variables
-.env
+.vscode/
 
 # Logs
 logs/
 
-# Reports
-reports/
+# Models
+models/*.pkl
 
-# OS Files
+# Environment Variables
+.env
+
+# OS
 .DS_Store
 Thumbs.db
